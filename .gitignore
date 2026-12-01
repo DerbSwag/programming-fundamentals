@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+virtualenv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Go and native build outputs
+/bin/
+/out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+coverage.out
+
+# Local editor, OS and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*~
+
+# Secrets and private assessment material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.local.*
+secrets/
+.secrets/
+/evidence/private/
+/assessments/private/
