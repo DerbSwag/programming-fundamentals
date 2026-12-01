@@ -1,0 +1,22 @@
+# Daily Learning Record
+
+- Date:
+- Learning day:
+- Phase:
+- Topic:
+- Actual learning duration:
+- Learning objectives:
+- Concept summary:
+- Exercise requirements:
+- Learner pseudocode:
+- Source file reference:
+- Execution results:
+- Errors encountered:
+- Debugging approach:
+- Tests and results:
+- Learner code explanation:
+- AI assistance level and timing:
+- AI review findings:
+- Confirmed skill gaps:
+- Assessment status:
+- Next learning objective:
